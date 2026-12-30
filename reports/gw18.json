@@ -1,0 +1,265 @@
+{
+  "fixtures": [
+    [
+      "HUL",
+      "LEE"
+    ],
+    [
+      "TOT",
+      "BHA"
+    ],
+    [
+      "EVE",
+      "MCI"
+    ],
+    [
+      "COV",
+      "BRE"
+    ],
+    [
+      "CRY",
+      "BOU"
+    ],
+    [
+      "FUL",
+      "ARS"
+    ],
+    [
+      "MUN",
+      "SUN"
+    ],
+    [
+      "NEW",
+      "NFO"
+    ],
+    [
+      "AVL",
+      "LIV"
+    ],
+    [
+      "IPS",
+      "CHE"
+    ]
+  ],
+  "lineup": {
+    "bank": 41,
+    "cap": "411",
+    "chip": null,
+    "hit": 0,
+    "ids": [
+      "109",
+      "112",
+      "60",
+      "334",
+      "366",
+      "368",
+      "124",
+      "68",
+      "53",
+      "411",
+      "79",
+      "496",
+      "8",
+      "138",
+      "32"
+    ],
+    "players": {
+      "109": {
+        "club": "BHA",
+        "name": "Verbruggen",
+        "pos": "GK"
+      },
+      "112": {
+        "club": "TOT",
+        "name": "Van Hecke",
+        "pos": "DEF"
+      },
+      "124": {
+        "club": "BHA",
+        "name": "Groß",
+        "pos": "MID"
+      },
+      "138": {
+        "club": "BHA",
+        "name": "Kostoulas",
+        "pos": "FWD"
+      },
+      "32": {
+        "club": "AVL",
+        "name": "Cash",
+        "pos": "DEF"
+      },
+      "334": {
+        "club": "LEE",
+        "name": "Muharemović",
+        "pos": "DEF"
+      },
+      "366": {
+        "club": "LIV",
+        "name": "Wirtz",
+        "pos": "MID"
+      },
+      "368": {
+        "club": "LIV",
+        "name": "Szoboszlai",
+        "pos": "MID"
+      },
+      "411": {
+        "club": "MCI",
+        "name": "Haaland",
+        "pos": "FWD"
+      },
+      "496": {
+        "club": "TOT",
+        "name": "Kinsky",
+        "pos": "GK"
+      },
+      "53": {
+        "club": "AVL",
+        "name": "Manzambi",
+        "pos": "MID"
+      },
+      "60": {
+        "club": "BOU",
+        "name": "Hill",
+        "pos": "DEF"
+      },
+      "68": {
+        "club": "BOU",
+        "name": "Tavernier",
+        "pos": "MID"
+      },
+      "79": {
+        "club": "BOU",
+        "name": "Evanilson",
+        "pos": "FWD"
+      },
+      "8": {
+        "club": "ARS",
+        "name": "Calafiori",
+        "pos": "DEF"
+      }
+    },
+    "vice": "366"
+  },
+  "plan": {
+    "bank": 1,
+    "bench": [
+      "572",
+      "112",
+      "613",
+      "534"
+    ],
+    "cap": "426",
+    "chip": "3xc",
+    "deadline": "2026-12-29T18:00:00+00:00",
+    "gw": 18,
+    "hit": 0,
+    "players": {
+      "109": {
+        "club": "BHA",
+        "name": "Verbruggen",
+        "pos": "GK",
+        "pred": 4.027
+      },
+      "112": {
+        "club": "TOT",
+        "name": "Van Hecke",
+        "pos": "DEF",
+        "pred": 3.777
+      },
+      "115": {
+        "club": "BHA",
+        "name": "De Cuyper",
+        "pos": "DEF",
+        "pred": 4.891
+      },
+      "124": {
+        "club": "BHA",
+        "name": "Groß",
+        "pos": "MID",
+        "pred": 4.527
+      },
+      "166": {
+        "club": "AVL",
+        "name": "N.Jackson",
+        "pos": "FWD",
+        "pred": 4.816
+      },
+      "330": {
+        "club": "LEE",
+        "name": "Bogle",
+        "pos": "DEF",
+        "pred": 4.795
+      },
+      "346": {
+        "club": "LEE",
+        "name": "Calvert-Lewin",
+        "pos": "FWD",
+        "pred": 5.243
+      },
+      "411": {
+        "club": "MCI",
+        "name": "Haaland",
+        "pos": "FWD",
+        "pred": 6.407
+      },
+      "426": {
+        "club": "MUN",
+        "name": "B.Fernandes",
+        "pos": "MID",
+        "pred": 6.809
+      },
+      "453": {
+        "club": "NEW",
+        "name": "Barnes",
+        "pos": "MID",
+        "pred": 5.317
+      },
+      "53": {
+        "club": "AVL",
+        "name": "Manzambi",
+        "pos": "MID",
+        "pred": 4.422
+      },
+      "534": {
+        "club": "SUN",
+        "name": "Hume",
+        "pos": "DEF",
+        "pred": 3.009
+      },
+      "566": {
+        "club": "BOU",
+        "name": "Silva",
+        "pos": "DEF",
+        "pred": 4.957
+      },
+      "572": {
+        "club": "HUL",
+        "name": "Tzolakis",
+        "pos": "GK",
+        "pred": 3.614
+      },
+      "613": {
+        "club": "SUN",
+        "name": "Ahoka",
+        "pos": "MID",
+        "pred": 3.289
+      }
+    },
+    "vice": "411",
+    "xi": [
+      "53",
+      "109",
+      "115",
+      "124",
+      "166",
+      "330",
+      "346",
+      "411",
+      "426",
+      "453",
+      "566"
+    ]
+  }
+}
