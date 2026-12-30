@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 import streamlit as st
 import matchday
 from scoreboard import stylesheet, scoreboard
-from season import timestamp,START,END
+from season import timestamp,START,END,review_status
 
 st.set_page_config(page_title='Matchbook · FPL',page_icon='⚽',layout='wide',initial_sidebar_state='collapsed')
 root=Path(__file__).parent/'reports'
@@ -102,7 +102,7 @@ def refresh(gw,week):
         return previous,True
 
 
-@st.fragment(run_every=60 if livegw else None)
+@st.fragment(run_every=60 if livegw or status.get("upcoming") else None)
 def dashboard():
     snapshot,stale_feed=refresh(livegw,weeks[livegw]) if livegw else (None,False)
     agent=user=None
@@ -169,10 +169,12 @@ def dashboard():
         block(f'<div class="panel"><div class="small">{"GW"+str(nextgw)+" deadline" if nextgw else "Competition"}</div><div class="mainval">{t}</div><div class="detail">{sub}</div></div>')
     with right:
         last=status.get('checked')
-        stale=last and (datetime.now(timezone.utc)-timestamp(last)).total_seconds()>10800
-        label='Check overdue' if stale else ('Lineup sealed' if status.get('saved') else (f'Preparing GW{START}' if not weeks else 'Between rounds'))
-        if 'Waiting' in status['message']:label='Verification pending'
-        block(f'<div class="panel"><div class="small">Cloud manager</div><div class="mainval">{label}</div><div class="detail">Last check · {when(last)}</div></div>')
+        label,slot=review_status(status,datetime.now(timezone.utc))
+        detail=f'{"Last published check" if status.get("snapshot") else "Last check"} · {when(last)}'
+        if slot:
+            target='Check due' if label=='Check overdue' else 'Next target'
+            detail+=f'<br>{target} · {when(slot.isoformat())}'
+        block(f'<div class="panel"><div class="small">Cloud manager</div><div class="mainval">{label}</div><div class="detail">{detail}</div></div>')
     if not weeks:
         block('<div class="panel"><div class="flex"><div class="small">Season timeline</div><span class="pill">'+str(END-START+1)+' gameweeks</span></div><div class="trail">'+''.join(f'<div class="round" style="{"color:white;background:#146752" if g==nextgw else ""}">{g}</div>' for g in range(START,END+1))+'</div><div class="detail">'+esc(status['message'])+'</div></div>')
         st.subheader('Opening round')
