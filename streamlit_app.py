@@ -5,7 +5,7 @@ from datetime import datetime,timezone
 from zoneinfo import ZoneInfo
 import streamlit as st
 import matchday
-from scoreboard import STYLESHEET, scoreboard
+from scoreboard import stylesheet, scoreboard
 from season import timestamp,START,END
 
 st.set_page_config(page_title='Matchbook · FPL',page_icon='⚽',layout='wide',initial_sidebar_state='collapsed')
@@ -36,7 +36,7 @@ def load():
             weeks[x['plan']['gw']]=x
     return status,weeks
 
-st.html(f'<style>{STYLESHEET.read_text()}</style>')
+st.html(f'<style>{stylesheet()}</style>')
 status,weeks=load()
 # This checkout only. Streamlit Cloud follows the repository directly.
 if (root.parent/'.git').exists() and shutil.which('gh') and (root.parent/'.local-dashboard').exists():

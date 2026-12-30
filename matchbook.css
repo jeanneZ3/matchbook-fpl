@@ -38,7 +38,8 @@
   margin-top:clamp(8px,1.1cqw,16px);
   height:clamp(46px,6.4cqw,84px);
   width:auto;
-  aspect-ratio:480/259
+  aspect-ratio:480/259;
+  background:url('/app/static/havertz-haaland.png') center bottom/contain no-repeat
 }
 .status{gap:2cqw}
 .phase{gap:.65em}
