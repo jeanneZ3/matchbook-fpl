@@ -113,3 +113,7 @@ h3[id]{font:600 clamp(24px,3.4vw,49px)/1.08 var(--display)!important;letter-spac
   [data-testid="stColumn"] [data-testid="stCaptionContainer"] p{padding:0 8px 14px}
   h2[id]{padding:24px 0 16px!important}
 }
+/* Leave room for Community Cloud's Fork and source buttons when present. */
+[data-testid="stApp"]:has([data-testid="stHeader"] [data-testid="stBaseButton-header"]) [data-testid="stMainBlockContainer"] {
+  padding-top:max(52px,2.21022vw)
+}
