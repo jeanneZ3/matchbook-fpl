@@ -104,6 +104,15 @@ def refresh(gw,week):
 
 @st.fragment(run_every=60 if livegw or status.get("upcoming") else None)
 def dashboard():
+    # A tab can remain open across a report release. Rebuild the whole page
+    # when the public data changes, including the current week and totals.
+    if status.get('snapshot'):
+        try:
+            changed = load() != (status, weeks)
+        except (OSError, ValueError, KeyError):
+            changed = False  # Keep the previous snapshot during deployment.
+        if changed:
+            st.rerun()
     snapshot,stale_feed=refresh(livegw,weeks[livegw]) if livegw else (None,False)
     agent=user=None
     if snapshot:
